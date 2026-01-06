@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #de9494;
+}
+
+
+.todo-header{
+  text-align: center;
+  margin-bottom: 20px;
+  display:flex;
+  gap:10px;
+}
+.todo-icon {
+  width: 50px; 
+  height: 50px;  
+  object-fit: contain;
+}
+#todo-input {
+  padding: 8px;
+  width: 300px;
+}
+.input-area {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 8px;
+  width: 300px;
+}
+
+.a-btn{
+  padding: 8px 12px;
+  cursor: pointer;
+  background-color: crimson;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: white;
+  margin: 5px 0;
+  padding: 10px;
+  display: flex;  
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  gap: 12px;
+}
+
+li.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+li span{
+    flex-grow: 1;
+    text-align: left;
+}
+
+.remove-btn {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.todo-checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
